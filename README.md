@@ -1,4 +1,4 @@
-# Jotly v1.5
+# Jotly v1.6
 Open. Jot. Done.
 Enable GitHub Pages from main / root. Publish the previously supplied Firestore rules in Firebase. Upload approved icon-192.png, icon-512.png and favicon.ico to the root; SVG is a temporary fallback. Firebase web configuration is public client configuration, not a server credential. Test email and Google sign-in, note creation, autosave, offline reload and account isolation before relying on the app. Persistent cache remains on the device; use a trusted device. Draft recovery is limited to changes flushed to Firestore's local cache.
 
@@ -11,3 +11,5 @@ v1.3: Muted note/category palettes, list/grid, compact previews, system/light/da
 v1.4: Note action bottom sheets, long press and horizontal swipe to open actions, accessible ellipsis buttons, multi-select and bulk category moves, duplication and quick checklist creation. Selection spans filters until canceled. Bulk moves are chunked into batches of 400; multiple batches are not globally atomic. No rules changes.
 
 v1.5: Six built-in templates, private synced personal templates, template search, rename/delete and independent note creation. Save a note or current editor content as a template. Checklist completion resets when reused. To change template contents, create a note from it and save a new template. Existing rules already allow the templates collection.
+
+v1.6: Soft deletion, archive, restore, explicit permanent deletion, latest ten revision display, note-only JSON backup/import as copies, plain text export, local draft recovery. Revision history requires network; revisions are not automatically pruned. Draft is device-local and not encrypted. Account deletion and conflict resolution deferred. No rules changes.

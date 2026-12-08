@@ -1,4 +1,4 @@
-# Jotly v1.3
+# Jotly v1.4
 Open. Jot. Done.
 Enable GitHub Pages from main / root. Publish the previously supplied Firestore rules in Firebase. Upload approved icon-192.png, icon-512.png and favicon.ico to the root; SVG is a temporary fallback. Firebase web configuration is public client configuration, not a server credential. Test email and Google sign-in, note creation, autosave, offline reload and account isolation before relying on the app. Persistent cache remains on the device; use a trusted device. Draft recovery is limited to changes flushed to Firestore's local cache.
 
@@ -7,3 +7,5 @@ v1.1: Categories, inline tags, favorites, pinning, instant search and sorting. E
 v1.2: Rich HTML editor with sanitized stored markup, plain text search, formatting, checklist toggles, word count and detected web/email links. Browser editing commands provide undo/redo where supported. All app-generated prompts, confirmations and notifications must use in-app dialogs or three-second toasts; provider/browser authentication and OS dialogs remain outside app control. No rules changes.
 
 v1.3: Muted note/category palettes, list/grid, compact previews, system/light/dark themes and per-account synced appearance/sort preferences. Existing documents default to neutral colors. No rules changes.
+
+v1.4: Note action bottom sheets, long press and horizontal swipe to open actions, accessible ellipsis buttons, multi-select and bulk category moves, duplication and quick checklist creation. Selection spans filters until canceled. Bulk moves are chunked into batches of 400; multiple batches are not globally atomic. No rules changes.

@@ -1,0 +1,1 @@
+export const firebaseConfig={apiKey:"AIzaSyCUVWMXtLbtOmNwW1ch68MpMfcvyx0ugiQ",authDomain:"jotly-89163.firebaseapp.com",projectId:"jotly-89163",messagingSenderId:"416156871208",appId:"1:416156871208:web:87e41b158b75e3ad17231d"};

@@ -29,3 +29,5 @@ v1.9.3: Status dots, writing-first editor, focus new notes only, compact home to
 v1.9.4: Remove Quick Jot; FAB search, toggleable custom category chips, favorites-first sorting, colored refresh icon, edge swipe back with accessible keyboard fallback, share beside delete, toolbar spacing and borderless drawer focus. Live iOS gesture testing pending.
 
 v1.9.5: Long-press note actions, no card ellipsis, compact three-column action sheet, outside tap dismissal, keyboard context-menu shortcut. Device testing pending.
+
+v1.9.5.1: Refresh waits for service worker activation, bypasses HTTP cache for shell requests and uses a cache-busting navigation. Existing Firestore and local data retained. Live installed-PWA verification pending.

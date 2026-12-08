@@ -1,4 +1,4 @@
-# Jotly v1.9
+# Jotly v1.9.1
 Open. Jot. Done.
 Enable GitHub Pages from main / root. Publish the previously supplied Firestore rules in Firebase. Upload approved icon-192.png, icon-512.png and favicon.ico to the root; SVG is a temporary fallback. Firebase web configuration is public client configuration, not a server credential. Test email and Google sign-in, note creation, autosave, offline reload and account isolation before relying on the app. Persistent cache remains on the device; use a trusted device. Draft recovery is limited to changes flushed to Firestore's local cache.
 
@@ -19,3 +19,5 @@ v1.7: Individual note sharing from editor or contextual actions, plain/formatted
 v1.8: Explicit auto-title flag for new edits, multi-note local draft recovery, token-guarded draft clearing after sync, search normalization and debounce, 60-note incremental rendering, compact previews, failed-save feedback and Markdown escape fix. Existing titles without autoTitle remain manual. Firestore still loads the entire note collection. No rules changes.
 
 v1.9: Welcome dialog with device-local opt-out, About Jotly, expanded install guidance, accessible dialog labels and live status, focus indicators, reduced motion, dialog-local toasts, empty draft cleanup and scoped offline cache with optional SDK precaching. Static JS syntax and literal DOM ID checks passed. Live acceptance tests still required: auth, offline cold start, reconnect, draft recovery, deletion, revision restore, exports, iOS/Android installation, cross-account isolation and Firestore emulator rules. Account deletion and advanced conflict resolution remain deferred. No rules changes.
+
+v1.9.1: Required manual title, quick jot opens editor, existing titles preserved, SVG controls, flat translucent drawer, outside dismissal, separate Done footers, larger square checklist indicators, subtle focus and pending preference protection. Device testing pending.

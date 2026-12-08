@@ -1,4 +1,4 @@
-# Jotly v1.9.4
+# Jotly v1.9.5
 Open. Jot. Done.
 Enable GitHub Pages from main / root. Publish the previously supplied Firestore rules in Firebase. Upload approved icon-192.png, icon-512.png and favicon.ico to the root; SVG is a temporary fallback. Firebase web configuration is public client configuration, not a server credential. Test email and Google sign-in, note creation, autosave, offline reload and account isolation before relying on the app. Persistent cache remains on the device; use a trusted device. Draft recovery is limited to changes flushed to Firestore's local cache.
 
@@ -27,3 +27,5 @@ v1.9.2: Radio appearance, custom dropdowns, color swatches, expandable FAB, seam
 v1.9.3: Status dots, writing-first editor, focus new notes only, compact home tools, select icon, improved label spacing. iOS keyboard behavior requires device testing.
 
 v1.9.4: Remove Quick Jot; FAB search, toggleable custom category chips, favorites-first sorting, colored refresh icon, edge swipe back with accessible keyboard fallback, share beside delete, toolbar spacing and borderless drawer focus. Live iOS gesture testing pending.
+
+v1.9.5: Long-press note actions, no card ellipsis, compact three-column action sheet, outside tap dismissal, keyboard context-menu shortcut. Device testing pending.
